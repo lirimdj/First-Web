@@ -1,0 +1,239 @@
+body{
+    background-color: #fff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+.header {
+    display: flex;
+    background-color: #1F2937; /* Dark background color from the image */
+    flex-direction: row;
+    align-items: center; /* Vertically centers the logo and links */
+    color: white;
+}
+
+#logo {
+    font-size: 15px;
+    font-weight: bold;
+    margin-right: auto; /* Pushes everything else in the header to the far right */
+    margin-left: 50px; /* Adds some space between the logo and the left edge of the header */
+}
+
+.item {
+    background-color: #1F2937;
+    margin: 10px;
+    padding: 10px;
+}
+
+#head1 {
+    font-size: 15px;
+    font-weight: bold;
+    text-align: right;
+}
+
+#head2 {
+    font-size: 15px;
+    font-weight: bold;
+    text-align: right;
+}
+
+#head3 {
+    font-size: 15px;
+    font-weight: bold;
+    text-align: right;
+}
+
+
+/* The Main Hero Wrapper */
+.hero-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between; /* Pushes text to left, image to right */
+    background-color: #1F2937; /* Dark background color from the image */
+    padding: 50px 100px; /* Generates top/bottom and side breathing room */
+    color: white;
+    font-family: sans-serif;
+}
+
+/* Left Side Layout */
+.hero-text {
+    flex: 1; /* Allows text container to share space evenly */
+    max-width: 450px; /* Keeps text from stretching too wide across the screen */
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0 0 15px 0; /* Clear bottom margin to separate from paragraph */
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #E5E7EB; /* Lower contrast muted gray text */
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+/* Blue Sign Up Button */
+.signup-btn {
+    background-color: #3B82F6; /* Bright blue button fill */
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px; /* Smooth rounded corners */
+    cursor: pointer;
+}
+
+/* Right Side Image Placeholder */
+.placeholder-img {
+    flex: 1; 
+    max-width: 500px;
+    height: 250px;
+    background-color: #6B7280; /* Gray box fill color */
+    color: #E5E7EB;
+    
+    /* Centers the placeholder text exactly inside the gray box */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+/* 1. Main section stack (Stacks Text on top of the Row of boxes) */
+.randominfo {
+    display: flex;
+    flex-direction: column; /* Forces text to stay ABOVE the boxes */
+    align-items: center;    /* Perfectly centers the text and the box row horizontally */
+    margin-top: 100px;
+    background: white;
+    width: 100%;
+    margin-bottom: 100px;
+}
+
+/* 2. Centered heading text */
+.randominfo h1 {
+    color: black;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;     /* Ensures text centers internally if it wraps */
+    margin-top: 50px;   /* Creates breathing room between text and boxes */
+    margin-bottom: 100px;  /* Creates breathing room between text and boxes */
+}
+
+/* 3. The actual row container for the boxes */
+.boxes-row {
+    display: flex;
+    flex-direction: row;    /* Keeps the boxes lined up side-by-side in a row */
+    justify-content: center; /* Centers the row of boxes on the screen */
+    gap: 30px;              /* Controls the spacing directly between each box */
+    flex-wrap: wrap;        /* Prevents boxes from breaking on smaller screens */
+}
+
+/* 4. Individual box styling */
+.randominfo .boxes {
+    background: white;
+    border: 4px solid #3B82F6; /* Clean blue border */
+    width: 150px;             /* Box width */
+    height: 150px;            /* Box height */
+    border-radius: 12px;       /* Smooth rounded corners */
+    margin-bottom: 200px;        /* Adds space below each box */
+}
+
+
+.boxes-row p {
+    color: black;
+    font-size: 16px;
+    text-align: center;      /* Centers text inside each box */
+    margin-top:  170px;       /* Adds space between the box and its text */
+}
+
+.quotes{   
+    display: flex;
+    flex-direction: column;
+    background-color: #838383;
+    color: black;
+    font-style: italic;
+    height: 300px;
+}
+
+.quotes h2{
+    color: #1F2937;
+    font-size: 30px;
+    text-align: left;
+    margin: 50px 100px; /* Adds breathing room around the quote */
+}
+
+.quotes h5 {
+    font-size: 18px;
+    text-align: right;
+    margin: 20px 100px; /* Adds breathing room around the quote */
+}
+
+
+/* The Blue Banner Container */
+.rekllama {
+    display: flex;
+    flex-direction: row;
+    align-items: center;         /* Vertically centers text and button inside the banner */
+    justify-content: space-between; /* Pushes text to the far left, button to the far right */
+    
+    background-color: #3B82F6;   /* Bright blue background matching the image */
+    color: white;
+    width: 800px;
+    height: 120px;               /* Sized cleanly to fit content comfortably */
+    padding: 0 50px;             /* Generates standard inner padding on the sides */
+    border-radius: 12px;         /* Creates the soft rounded corners seen in the image */
+    margin: 50px auto;           /* Perfectly centers the entire banner element on your webpage */
+    box-sizing: border-box;      /* Keeps padding from stretching the total width */
+}
+
+/* Left Side Text Content */
+.cta-text {
+    text-align: left;
+}
+
+.rekllama h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 5px 0;           /* Tiny bottom margin to keep description close */
+}
+
+.rekllama p {
+    font-size: 14px;
+    color: #E5E7EB;              /* Muted white/gray tone for subtle contrast */
+    margin: 0;
+}
+
+/* Right Side White Border Button */
+.rekllama .cta-btn {
+    background-color: transparent; /* No fill color */
+    color: white;
+    border: 2px solid white;     /* Clean white outline border */
+    padding: 10px 28px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;         /* Keeps button text on one line */
+    transition: background 0.2s;
+}
+
+/* Optional hover effect to make it feel interactive */
+.rekllama .cta-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+.footer {
+    background-color: #1F2937; /* Dark background color */
+    color: white;
+    text-align: center;
+    padding: 20px 0;           /* Adds vertical padding for breathing room */
+    font-size: 8px;
+}
